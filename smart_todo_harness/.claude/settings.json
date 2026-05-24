@@ -1,0 +1,17 @@
+// smart_todo_harness/.claude/settings.json
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "bash",
+            "args": [".claude/hooks/pre-bash-firewall.sh"]
+          }
+        ]
+      }
+    ]
+  }
+}
